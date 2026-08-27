@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F17 · NXE Control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">
+          <span class="wordmark">ASML</span>
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span class="product">NXE Control</span>
+        </a>
+        <div class="top-right">Veldhoven · NXE / NXT</div>
+      </header>
+
+      <main class="main session">
+        <header class="session-head">
+          <div class="session-kicker">ASML · F17 · Veldhoven</div>
+          <h1>overlay residual / heat</h1>
+        </header>
+
+        <section class="tiles" aria-label="F17">
+          <article class="tile watch">
+            <div class="tile-label">Heat</div>
+            <div class="tile-value">22.08<span class="unit">°C</span></div>
+            <div class="tile-sub"></div>
+            <div class="tile-spec">spec 22.00 ± 0.10</div>
+            <span class="pill watch">Watch</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile-label">Humidity</div>
+            <div class="tile-value">45.2<span class="unit">%RH</span></div>
+            <div class="tile-sub"></div>
+            <div class="tile-spec">spec 45.0 ± 2.0</div>
+            <span class="pill ok">In spec</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile-label">SDT</div>
+            <div class="tile-value">0.94<span class="unit">nm</span></div>
+            <div class="tile-sub">residual</div>
+            <div class="tile-spec">spec ≤ 1.20</div>
+            <span class="pill ok">In spec</span>
+          </article>
+        </section>
+
+        <section class="lot-note">
+          <h2>Lot note</h2>
+          <p>Residual after the last illumination tweak. Heat on F17 is on watch at 22.08 °C.</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

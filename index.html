@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NXE Control · ASML</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">
+          <span class="wordmark">ASML</span>
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span class="product">NXE Control</span>
+        </a>
+        <div class="top-right">Veldhoven · NXE / NXT</div>
+      </header>
+
+      <main class="main">
+        <div class="page-head">
+          <h1>Control center</h1>
+          <p>Veldhoven · F17 in focus</p>
+        </div>
+
+        <section class="tiles" aria-label="F17">
+          <article class="tile watch">
+            <div class="tile-label">Heat</div>
+            <div class="tile-value">22.08<span class="unit">°C</span></div>
+            <div class="tile-sub"></div>
+            <div class="tile-spec">spec 22.00 ± 0.10</div>
+            <span class="pill watch">Watch</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile-label">Humidity</div>
+            <div class="tile-value">45.2<span class="unit">%RH</span></div>
+            <div class="tile-sub"></div>
+            <div class="tile-spec">spec 45.0 ± 2.0</div>
+            <span class="pill ok">In spec</span>
+          </article>
+
+          <article class="tile">
+            <div class="tile-label">SDT</div>
+            <div class="tile-value">0.94<span class="unit">nm</span></div>
+            <div class="tile-sub">residual</div>
+            <div class="tile-spec">spec ≤ 1.20</div>
+            <span class="pill ok">In spec</span>
+          </article>
+        </section>
+
+        <section class="bay">
+          <h2 class="bay-head">Bay</h2>
+          <div class="bay-list">
+            <article class="bay-card watch">
+              <div class="bay-id">
+                <h2>F17</h2>
+                <span class="pill watch">Watch</span>
+              </div>
+              <div class="bay-actions">
+                <a class="btn" href="f17.html">Open F17</a>
+              </div>
+              <dl class="bay-metrics">
+                <div class="metric">
+                  <dt>Heat</dt>
+                  <dd>22.08<span class="unit">°C</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>Humidity</dt>
+                  <dd>45.2<span class="unit">%RH</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>SDT</dt>
+                  <dd>0.94<span class="unit">nm</span></dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="bay-card">
+              <div class="bay-id">
+                <h2>F04</h2>
+                <span class="pill ok">In spec</span>
+              </div>
+              <dl class="bay-metrics">
+                <div class="metric">
+                  <dt>Heat</dt>
+                  <dd>21.97<span class="unit">°C</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>Humidity</dt>
+                  <dd>44.7<span class="unit">%RH</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>SDT</dt>
+                  <dd>0.81<span class="unit">nm</span></dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="bay-card">
+              <div class="bay-id">
+                <h2>F11</h2>
+                <span class="pill ok">In spec</span>
+              </div>
+              <dl class="bay-metrics">
+                <div class="metric">
+                  <dt>Heat</dt>
+                  <dd>22.01<span class="unit">°C</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>Humidity</dt>
+                  <dd>45.4<span class="unit">%RH</span></dd>
+                </div>
+                <div class="metric">
+                  <dt>SDT</dt>
+                  <dd>1.04<span class="unit">nm</span></dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
